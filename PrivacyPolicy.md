@@ -35,7 +35,7 @@ When you interact with our websites and products, we collect information (person
 
 whhema may collect, generate and/or receive the following information:
 ### Usage information
-Certain data about the device you use to connect to whema and your use of the Site and/or Products is automatically recorded on our systems, including:
+Certain data about the device you use to connect to whhema and your use of the Site and/or Products is automatically recorded on our systems, including:
 
 Contact details i.e. email. This information may be needed to enter into an agreement with you, provide you with our services, and communicate with you.
 
@@ -133,7 +133,7 @@ Even if you unsubscribe from promotional emails, all whhema account holders will
 ### data storage and transmission
 Information submitted to whhema will be transferred to, processed and stored in China, the Republic of Cyprus, the United Kingdom of Great Britain and Northern Ireland, the United States of America and Ukraine. 
 
-Data stored and processed by whema may sometimes be moved (in a secure manner) between these areas. When you use the Products on a computing device, your saved User Content will be stored locally on that device and synchronized with our servers. If you post or transmit any information to our website and/or products, you agree that in China, the Republic of Cyprus, the United Kingdom of Great Britain and Northern Ireland, the United States of America and Ukraine.
+Data stored and processed by whhema may sometimes be moved (in a secure manner) between these areas. When you use the Products on a computing device, your saved User Content will be stored locally on that device and synchronized with our servers. If you post or transmit any information to our website and/or products, you agree that in China, the Republic of Cyprus, the United Kingdom of Great Britain and Northern Ireland, the United States of America and Ukraine.
 
 ### Information storage period
 As a general rule, we will retain your personal data while you are a customer and will delete your personal data within 30 (thirty) calendar days of termination of the User Agreement by either party or upon written request. 
